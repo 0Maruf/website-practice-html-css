@@ -398,3 +398,20 @@ fieldset legend {
 }
 
 
+.back-to-top{
+  position: fixed;
+  bottom: 2rem ;
+  right: 1rem ;
+  z-index: 10;
+  width: 80px ;
+  height: 20px ;
+  background: #fff ;
+  padding: 0.70rem;
+  border-radius:30px;
+  text-decoration: none;
+  transform: background 0.4s , opacity 0.4s;
+}
+.back-to-top:hover{
+  background-color: blue;
+  color: white;
+}
