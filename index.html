@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- header  -->
 <header id="main-head">
     <div class="logo">
 <img src="bdCalling.png" alt="">
@@ -215,10 +216,112 @@
       <a href="#" class="btn next">Next Post →</a>
     </div>
   </article>
-
-
 </section>
 
+<!-- Table Demo -->
+<section>
+<article class="post">
+  <h2 class="post-title">Post Title — Table Demo</h2>
+
+  <div class="table-wrap">
+    <table class="demo-table">
+      <caption>Recent Posts Overview</caption>
+
+      <thead>
+        <tr>
+          <th scope="col">Title</th>
+          <th scope="col">Date</th>
+          <th scope="col">Category</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>How to Use Flexbox</td>
+          <td>2025-04-10</td>
+          <td>CSS</td>
+        </tr>
+
+        <tr>
+          <td>Creating a Hero Section</td>
+          <td>2025-03-28</td>
+          <td>Design</td>
+        </tr>
+
+        <tr>
+          <td>Blog Cards (Responsive)</td>
+          <td>2025-02-15</td>
+          <td>Frontend</td>
+        </tr>
+
+        <tr>
+          <td>Single Post Template</td>
+          <td>2025-01-08</td>
+          <td>Templates</td>
+        </tr>
+
+        <!-- colspan example -->
+        <tr>
+          <td colspan="3" class="note">Showing 4 latest posts — view more on the archive page.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</article>
+</section>
+
+<!-- contact form  -->
+<section class="contact-section">
+  <h2>Contact Us</h2>
+  <form class="contact-form">
+    <!-- Name -->
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+    <!-- Email -->
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+    <!-- Message -->
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="5" placeholder="Write your message..."></textarea>
+
+    <!-- Checkbox -->
+    <div class="form-group">
+      <input type="checkbox" id="subscribe" name="subscribe">
+      <label for="subscribe">Subscribe</label>
+    </div>
+
+    <!-- Radio group -->
+    <fieldset>
+      <legend>Contact reason</legend>
+      <div>
+        <input type="radio" id="support" name="reason" value="support">
+        <label for="support">Support</label>
+      </div>
+      <div>
+        <input type="radio" id="feedback" name="reason" value="feedback">
+        <label for="feedback">Feedback</label>
+      </div>
+      <div>
+        <input type="radio" id="other" name="reason" value="other">
+        <label for="other">Other</label>
+      </div>
+    </fieldset>
+
+    <!-- Select -->
+    <label for="topic">Topic</label>
+    <select id="topic" name="topic">
+      <option value="">-- Select a topic --</option>
+      <option value="design">Design</option>
+      <option value="development">Development</option>
+      <option value="marketing">Marketing</option>
+    </select>
+
+    <!-- Submit -->
+    <button type="submit">Send Message</button>
+  </form>
+</section>
 
 
 

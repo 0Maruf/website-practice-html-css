@@ -279,3 +279,122 @@ blockquote {
 .site-footer a:hover {
   color: #0077ff;
 }
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+
+.demo-table {
+  width: 100%;
+  border-collapse: collapse;           
+  font-size: 1rem;                
+  background: #fff;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.04);
+}
+
+.demo-table caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: 600;
+  padding: 0.5rem 0;
+  font-size: 0.95rem;
+  color: #222;
+}
+
+.demo-table thead th {
+  text-align: left;
+  padding: 10px 12px;                  
+  font-size: 0.95rem;
+  background: #aac7e4;
+  border-bottom: 2px solid #e6eef6;
+}
+
+.demo-table tbody td {
+  padding: 0.8rem 0.9rem;              
+  border-bottom: 1px solid #eef3f7;
+  vertical-align: top;
+  color: #333;
+}
+
+
+.demo-table .note {
+  font-style: italic;
+  color: #000000;
+  text-align: center;
+  padding: 0.9rem;
+  background: #aac7e4;
+}
+.contact-section {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.contact-form {
+  width: 100%;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 500;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea,
+.contact-form select {
+  width: 90%;
+  max-width: 500px;
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+  border-color: #0077ff;
+  outline: none;
+}
+
+/* Checkbox & radio */
+.form-group,
+fieldset {
+  margin-bottom: 1rem;
+}
+
+fieldset {
+  border: 1px solid #ddd;
+  padding: 0.8rem;
+  border-radius: 6px;
+}
+
+fieldset legend {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+/* Button */
+.contact-form button {
+  display: inline-block;
+  padding: 0.8rem 1.2rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  background: #0077ff;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.contact-form button:hover {
+  background: #005fcc;
+}
+
+
